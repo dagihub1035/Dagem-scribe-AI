@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Dagem Scribe AI",
+  "description": "A professional-grade AI transcription tool specialized for Amharic voice-to-text, designed for journalists and researchers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
